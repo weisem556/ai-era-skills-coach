@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI时代核心能力教练"
+  short_description: "每天十分钟刻意训练五项核心能力，并根据长期证据安排诊断、实战与成长追踪"
+  default_prompt: "使用 $ai-era-skills-coach 查看我的训练档案，并安排今天的 10 分钟核心能力训练。"

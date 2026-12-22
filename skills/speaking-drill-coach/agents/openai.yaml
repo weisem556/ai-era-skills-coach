@@ -1,0 +1,7 @@
+interface:
+  display_name: "清晰表达模块｜AI时代核心能力教练"
+  short_description: "总教练旗下的清晰表达训练模块，可单独调用，重点训练有条理、具体且能回应追问的表达"
+  default_prompt: "使用 $speaking-drill-coach 单独训练清晰表达。"
+
+policy:
+  allow_implicit_invocation: false
