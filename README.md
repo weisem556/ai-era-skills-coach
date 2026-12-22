@@ -17,6 +17,7 @@
 ## 内建机制
 
 - 每天约 10 分钟：提取或回顾、具体示范、独立生成、证据反馈、修复或迁移。
+- 挑战与修复罚则：用户作答前先声明挑战线和未达标后果；越线后立即做与漏洞相关、安全且限时的修复练习。
 - L1—L4 训练条件：有引导、独立、压力与变化、现实实践。
 - 证据优先：现实结果和实际行为比口头承诺、漂亮复盘更有说服力。
 - 长期档案：记录证据、薄弱点、重练变化、现实行动、提取线索和复习时间。
@@ -36,7 +37,7 @@
 
 ```powershell
 New-Item -ItemType Directory -Force "$HOME\.codex\skills" | Out-Null
-Expand-Archive .\ai-era-skills-coach-1.0.0.zip -DestinationPath "$HOME\.codex\skills" -Force
+Expand-Archive .\ai-era-skills-coach-1.1.0.zip -DestinationPath "$HOME\.codex\skills" -Force
 ```
 
 如果设置了 `CODEX_HOME`，把目标路径替换为 `$env:CODEX_HOME\skills`。
@@ -95,6 +96,12 @@ $CODEX_HOME/coach-data/ai-era-skills-coach/
 
 档案与 Skill 代码分开保存，因此更新或重新安装 Skill 不会覆盖训练历史。只有完成正式训练并进入反馈或重练阶段后才会创建记录；用户明确说“不记录”时不会写入档案。
 
+## 压力与惩罚
+
+每日主训练默认在作答前声明一项可观察的挑战线，以及未达标后马上执行的修复罚练。默认罚练是缩短时限、撤去提示、重答原问题或完成同类变式，每次通常为 15—45 秒。
+
+同一轮最多执行两级罚练；仍然失败时，教练必须降低难度或停止加压。体罚、危险动作、剥夺饮食睡眠、金钱处罚、公开羞辱、隐私暴露和无关任务都不允许使用。
+
 ## 仓库结构
 
 ```text
@@ -110,7 +117,7 @@ $CODEX_HOME/coach-data/ai-era-skills-coach/
 
 ## 版本
 
-当前版本：`1.0.0`
+当前版本：`1.1.0`
 
 ## 许可证
 
